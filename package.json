@@ -1,0 +1,22 @@
+{
+  "name": "foodapp",
+  "version": "1.0.0",
+  "description": "A food delivery app",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhishek-panda05/foodapp.git"
+  },
+  "keywords": [
+    "food",
+    "app"
+  ],
+  "author": "Abhishek Panda",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abhishek-panda05/foodapp/issues"
+  },
+  "homepage": "https://github.com/abhishek-panda05/foodapp#readme"
+}
