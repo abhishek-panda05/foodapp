@@ -3,20 +3,26 @@
   "version": "1.0.0",
   "description": "A food delivery app",
   "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
     "test": "jest"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/abhishek-panda05/foodapp.git"
   },
-  "keywords": [
-    "food",
-    "app"
-  ],
+  "keywords": [],
   "author": "Abhishek Panda",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/abhishek-panda05/foodapp/issues"
   },
-  "homepage": "https://github.com/abhishek-panda05/foodapp#readme"
+  "homepage": "https://github.com/abhishek-panda05/foodapp#readme",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
 }
